@@ -18,15 +18,12 @@
   </a>
 </p>
 
----
-
 ## About Me
 
 Software Engineering student at UCalgary focused on **full stack development** and **backend systems**. I like building software that people actually use and rely on every day!
 
 - 💼 **Currently:** Software Engineer Intern @ **Super.com** on the Flights team
 - 🛠️ **Currently building:** a NASA APOD idle screensaver 🛰️
----
 
 ## Featured Projects
 
@@ -38,8 +35,6 @@ Software Engineering student at UCalgary focused on **full stack development** a
 | [**OrbitScope**](https://github.com/MrZuberi/OrbitScope) | 3D solar system simulation that visualizes live NASA asteroid data approaching each planet across our solar system | C++, OpenGL, MongoDB |
 | [**MarkTube**](https://github.com/MrZuberi/MarkTube-For-Youtube) | Chrome extension that allows users to save timestamped notes while watching YouTube | JavaScript, Chrome Extensions API |
 | [**FileSenseAI**](https://github.com/MrZuberi/FileSenseAI) | AI file organizer that sorts large collections of files into specific folders based on the topic | Java, Spring Boot, LangChain4j, Cohere |
-
----
 
 ## Tech Stack
 
