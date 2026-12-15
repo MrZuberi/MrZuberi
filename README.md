@@ -31,9 +31,9 @@ Software Engineering student at the University of Calgary focused on **full stac
 |---------|-------------|------|
 | [**DriveSafe Calgary**](https://github.com/MrZuberi/DriveSafe-Calgary) | Used by 5,400+ Calgarians! Full stack web app that visualizes live traffic incidents and camera feeds across the city of Calgary | TypeScript, React, Python, Flask, Redis |
 | [**HeadsUp**](https://github.com/sanskar-ucal/HackTheChange-Headsup) | 🏆 1st Place at Hack the Change ($5K Prize)! macOS app that lets people with tetraplegia and other forms of paralysis control their Mac using AirPods head gestures | Swift, SwiftUI, Python |
-| [**VioFlux**](https://github.com/MrZuberi/VioFlux-TurBiohacks-2025) | 🏆 1st Place at TurBioHacks! Full stack violacein pathway simulator that models how bacterial gene edits affect pigment production | React, Python, Flask, NumPy |
 | [**OrbitScope**](https://github.com/MrZuberi/OrbitScope) | 3D solar system simulation that visualizes live NASA asteroid data approaching each planet across our solar system | C++, OpenGL, MongoDB |
 | [**MarkTube**](https://github.com/MrZuberi/MarkTube-For-Youtube) | Chrome extension that allows users to save timestamped notes while watching YouTube | JavaScript, Chrome Extensions API |
+| [**VioFlux**](https://github.com/MrZuberi/VioFlux-TurBiohacks-2025) | 🏆 1st Place at TurBioHacks! Full stack violacein pathway simulator that models how bacterial gene edits affect pigment production | React, Python, Flask, NumPy |
 | [**FileSenseAI**](https://github.com/MrZuberi/FileSenseAI) | AI file organizer that sorts large collections of files into specific folders based on the topic | Java, Spring Boot, LangChain4j, Cohere |
 
 ## Tech Stack
