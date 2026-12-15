@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Taha 👋</h1>
 
 <p align="center">
-  Software Engineering @ University of Calgary &nbsp;·&nbsp; Full Stack &amp; Backend &nbsp;·&nbsp; 2x Hackathon Winner
+  Software Engineering @ University of Calgary
 </p>
 
 <p align="center">
