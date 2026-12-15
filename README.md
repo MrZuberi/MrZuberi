@@ -32,12 +32,12 @@ Software Engineering student at UCalgary focused on **full stack development** a
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [**DriveSafe Calgary**](https://github.com/MrZuberi/DriveSafe-Calgary) | Live traffic incidents, an interactive map, and nearby camera feeds across Calgary, used by 5,400+ people | TypeScript, React, Python, Flask, Redis |
-| [**HeadsUp**](https://github.com/sanskar-ucal/HackTheChange-Headsup) | 🏆 1st Place at Hack the Change ($5K Prize)!  Hands free Mac control using AirPods head gestures for people with paralysis | Swift, SwiftUI, Python |
-| [**VioFlux**](https://github.com/MrZuberi/VioFlux-TurBiohacks-2025) | 🏆 1st Place at TurBioHacks! Simulator for modeling how bacterial gene edits affect pigment production | React, Python, Flask, NumPy |
-| [**OrbitScope**](https://github.com/MrZuberi/OrbitScope) | 3D solar system simulation that tracks live NASA asteroid data near each planet, optimized from 120 to 300+ FPS | C++, OpenGL, MongoDB |
-| [**MarkTube**](https://github.com/MrZuberi/MarkTube-For-Youtube) | Chrome extension for timestamped YouTube notes. Press Y to capture a note at the current time, then manage and export | JavaScript, Chrome Extensions API |
-| [**FileSenseAI**](https://github.com/MrZuberi/FileSenseAI) | AI file organizer that clusters files by topic using embeddings and sorts them into automatically named folders | Java, Spring Boot, LangChain4j, Cohere |
+| [**DriveSafe Calgary**](https://github.com/MrZuberi/DriveSafe-Calgary) | Used by 5,400+ Calgarians! Full stack web app that visualizes live traffic incidents and camera feeds across the city | TypeScript, React, Python, Flask, Redis |
+| [**HeadsUp**](https://github.com/sanskar-ucal/HackTheChange-Headsup) | 🏆 1st Place at Hack the Change ($5K Prize)! macOS app that lets people with paralysis control their Mac using AirPods head gestures | Swift, SwiftUI, Python |
+| [**VioFlux**](https://github.com/MrZuberi/VioFlux-TurBiohacks-2025) | 🏆 1st Place at TurBioHacks! Full stack simulator that models how bacterial gene edits affect pigment production | React, Python, Flask, NumPy |
+| [**OrbitScope**](https://github.com/MrZuberi/OrbitScope) | 3D solar system simulation that visualizes live NASA asteroid data approaching each planet | C++, OpenGL, MongoDB |
+| [**MarkTube**](https://github.com/MrZuberi/MarkTube-For-Youtube) | Chrome extension that saves timestamped notes while you watch YouTube videos | JavaScript, Chrome Extensions API |
+| [**FileSenseAI**](https://github.com/MrZuberi/FileSenseAI) | AI file organizer that sorts files into topic folders using embeddings and clustering | Java, Spring Boot, LangChain4j, Cohere |
 
 ---
 
