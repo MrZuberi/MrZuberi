@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Taha 👋</h1>
 
 <p align="center">
-  Software Engineering @ University of Calgary &nbsp;·&nbsp; Full Stack &amp; Backend &nbsp;·&nbsp; AI Tools
+  Software Engineering @ University of Calgary &nbsp;·&nbsp; Full Stack &amp; Backend &nbsp;·&nbsp;
 </p>
 
 <p align="center">
@@ -22,12 +22,10 @@
 
 ## About Me
 
-Software Engineering student at UCalgary focused on **full stack development** and **backend systems**. I like building software that real people depend on, from data pipelines that keep flight data accurate to tools that replaced paper forms for field crews. 2x hackathon winner 🏆
+Software Engineering student at UCalgary focused on **full stack development** and **backend systems**. I like building software that people actually use and rely on every day!
 
 - 💼 **Currently:** Software Engineer Intern @ **Super.com** on the Flights team
 - 🛠️ **Currently building:** a NASA APOD idle screensaver 🛰️
-- 🏆 **Latest win:** 1st Place at **Hack the Change x MLH** ($5K prize) with [`HeadsUp`](https://github.com/sanskar-ucal/HackTheChange-Headsup)
-
 ---
 
 ## Featured Projects
@@ -35,8 +33,8 @@ Software Engineering student at UCalgary focused on **full stack development** a
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**DriveSafe Calgary**](https://github.com/MrZuberi/DriveSafe-Calgary) | Live traffic incidents, an interactive map, and nearby camera feeds across Calgary, used by 5,400+ people | TypeScript, React, Python, Flask, Redis |
-| [**HeadsUp**](https://github.com/sanskar-ucal/HackTheChange-Headsup) | 🏆 1st Place at Hack the Change. Hands free Mac control using AirPods head gestures for people with paralysis | Swift, SwiftUI, Python |
-| [**VioFlux**](https://github.com/MrZuberi/VioFlux-TurBiohacks-2025) | 🏆 1st Place at TurBioHacks. Simulator for modeling how bacterial gene edits affect pigment production | React, Python, Flask, NumPy |
+| [**HeadsUp**](https://github.com/sanskar-ucal/HackTheChange-Headsup) | 🏆 1st Place at Hack the Change ($5K Prize)!  Hands free Mac control using AirPods head gestures for people with paralysis | Swift, SwiftUI, Python |
+| [**VioFlux**](https://github.com/MrZuberi/VioFlux-TurBiohacks-2025) | 🏆 1st Place at TurBioHacks! Simulator for modeling how bacterial gene edits affect pigment production | React, Python, Flask, NumPy |
 | [**OrbitScope**](https://github.com/MrZuberi/OrbitScope) | 3D solar system simulation that tracks live NASA asteroid data near each planet, optimized from 120 to 300+ FPS | C++, OpenGL, MongoDB |
 | [**MarkTube**](https://github.com/MrZuberi/MarkTube-For-Youtube) | Chrome extension for timestamped YouTube notes. Press Y to capture a note at the current time, then manage and export | JavaScript, Chrome Extensions API |
 | [**FileSenseAI**](https://github.com/MrZuberi/FileSenseAI) | AI file organizer that clusters files by topic using embeddings and sorts them into automatically named folders | Java, Spring Boot, LangChain4j, Cohere |
