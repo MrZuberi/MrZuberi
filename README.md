@@ -37,7 +37,7 @@ Software Engineering student at UCalgary focused on **full stack development** a
 | [**VioFlux**](https://github.com/MrZuberi/VioFlux-TurBiohacks-2025) | 🏆 1st Place at TurBioHacks! Full stack violacein pathway simulator that models how bacterial gene edits affect pigment production | React, Python, Flask, NumPy |
 | [**OrbitScope**](https://github.com/MrZuberi/OrbitScope) | 3D solar system simulation that visualizes live NASA asteroid data approaching each planet across our solar system | C++, OpenGL, MongoDB |
 | [**MarkTube**](https://github.com/MrZuberi/MarkTube-For-Youtube) | Chrome extension that allows users to save timestamped notes while watching YouTube | JavaScript, Chrome Extensions API |
-| [**FileSenseAI**](https://github.com/MrZuberi/FileSenseAI) | AI file organizer that sorts large collections of files into folders by topic using embeddings and clustering | Java, Spring Boot, LangChain4j, Cohere |
+| [**FileSenseAI**](https://github.com/MrZuberi/FileSenseAI) | AI file organizer that sorts large collections of files into specific folders based on the topic | Java, Spring Boot, LangChain4j, Cohere |
 
 ---
 
