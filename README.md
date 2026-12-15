@@ -36,7 +36,7 @@ Software Engineering student at UCalgary focused on **full stack development** a
 | [**HeadsUp**](https://github.com/sanskar-ucal/HackTheChange-Headsup) | 🏆 1st Place at Hack the Change ($5K Prize)! macOS app that lets people with tetraplegia and other forms of paralysis control their Mac using AirPods head gestures | Swift, SwiftUI, Python |
 | [**VioFlux**](https://github.com/MrZuberi/VioFlux-TurBiohacks-2025) | 🏆 1st Place at TurBioHacks! Full stack violacein pathway simulator that models how bacterial gene edits affect pigment production | React, Python, Flask, NumPy |
 | [**OrbitScope**](https://github.com/MrZuberi/OrbitScope) | 3D solar system simulation that visualizes live NASA asteroid data approaching each planet across our solar system | C++, OpenGL, MongoDB |
-| [**MarkTube**](https://github.com/MrZuberi/MarkTube-For-Youtube) | Chrome extension that allows users to save timestamped notes while watching YouTube videos | JavaScript, Chrome Extensions API |
+| [**MarkTube**](https://github.com/MrZuberi/MarkTube-For-Youtube) | Chrome extension that allows users to save timestamped notes while watching YouTube | JavaScript, Chrome Extensions API |
 | [**FileSenseAI**](https://github.com/MrZuberi/FileSenseAI) | AI file organizer that sorts large collections of files into folders by topic using embeddings and clustering | Java, Spring Boot, LangChain4j, Cohere |
 
 ---
