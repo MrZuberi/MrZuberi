@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Taha 👋</h1>
 
 <p align="center">
-  Software Engineering @ University of Calgary &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; 2x Hackathon Winner
+  Software Engineering @ UCalgary &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; 2x Hackathon Winner
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 ## About Me
 
-Software Engineering student at UCalgary focused on **full stack development** and **backend systems**. I like building software that people actually use and rely on every day!
+Software Engineering student at the University of Calgary focused on **full stack development** and **backend systems**. I like building software that people actually use and rely on every day!
 
 - 💼 **Currently:** Software Engineer Intern @ **Super.com** on the Flights team
 - 🛠️ **Currently building:** a NASA APOD idle screensaver 🛰️
