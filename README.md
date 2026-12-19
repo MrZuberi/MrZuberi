@@ -22,7 +22,6 @@
 
 Software Engineering student at the University of Calgary focused on **full stack development** and **backend systems**
 
-- 💼 **Currently:** Software Engineer Intern @ **Super.com**
 - 🛠️ **Currently building:** a NASA APOD idle screensaver 🛰️
 
 ## Featured Projects
